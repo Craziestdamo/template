@@ -3,25 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testing</title>
-
+    <title>Typographix Blog</title>
     <!-- Favicon from Desktop -->
     <link rel="icon" type="image/png" href="favicon.png">
-
-    <!-- Grab Favicon from Favicon.io-->
-    <!-- <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest"> -->
-
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="scrollbar.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <h1 class="test">Hello World!!!</h1>
-     <i class="fa fa-star"></i>
-     <!-- Script -->
-     <script src="script.js"></script>
+    <!-- Sticky Navigation -->
+    <nav id="navbar">
+        <div class="nav-left">
+            <h1 id="logo">Typographix</h1>
+        </div>
+        <div class="nav-right">
+            <a href="#">Home</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Skeleton for main featured article -->
+         <div class="skeleton featured-article-skeleton">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-line skeleton-line--large"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line"></div>
+         </div>
+
+         <!-- Skeleton for smaller articles -->
+          <div class="smaller-articles">
+            <div class="skeleton article-skeleton">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-line skeleton-line--large"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+            </div>
+            <div class="skeleton article-skeleton">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-line skeleton-line--large"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+            </div>
+            <div class="skeleton article-skeleton">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-line skeleton-line--large"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line"></div>
+            </div>
+          </div>
+
+        <!-- Main featured article -->
+        <div class="featured-article hidden">
+            <img src="https://images.unsplash.com/photo-1589875703627-f2eea568229a?w=1600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29tcHV0ZXIlMjBzZXR1cHxlbnwwfHwwfHx8MA%3D%3D" alt="Computer Setup">
+            <h1>Enhancing Productivity: Revolutionising Modern Workspaces</h1>
+            <p>The modern workplace is changing faster than most organisations can rewrite their policies. Hybrid schedules, global teams, automation, and higher expectations.....</p>
+            <a href="article1.html">Read More</a>
+        </div>
+
+        <!-- Three Smaller Articles -->
+        <div class="smaller-articles">
+            <!-- Article 2 -->
+            <div class="article hidden">
+                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Um9ib3QlMjBvbiUyMGElMjBiZW5jaHxlbnwwfHwwfHx8MA%3D%3D" alt="Robot on a bench">
+                <h2>Unveiling the Future: Quantum Leaps in Humanoid Robots</h2>
+                <p>Humanoid robots have long occupied a space between science fiction and experimental engineering. Today, that gap is
+                    closing fast. Advances in artificial intelligence....</p>
+                <a href="article2.html">Read More</a>
+            </div>
+            
+            <!-- Article 3 -->
+            <div class="article hidden">
+                <img src="https://media.istockphoto.com/id/497538394/pl/zdj%C4%99cie/m%C4%99%C5%BCczyzna-pracuj%C4%85cy-z-laptopa-pod-wod%C4%85.jpg?s=612x612&w=is&k=20&c=2ZLFX8FTbmDzQf1k6EgHTqNjiGV_1zqtw9ld3MxbY48=" alt="Underwater Computer">
+                <h2>Diving Deep: Underwater Cooling for Computer Hardware</h2>
+                <p>As computing power continues to scale, heat has become one of the most critical constraints in modern hardware design. High-performance processors....</p>
+                <a href="article3.html">Read More</a>
+            </div>
+            
+            <!-- Article 4 -->
+            <div class="article hidden">
+                <img src="https://images.unsplash.com/photo-1636068585758-a76ef1530c03?w=1600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8V2luZG1pbGwlMjBGYXJtfGVufDB8fDB8fHww" alt="Windmill Farm">
+                <h2>Harnessing the Breeze: The Future of Wind Energy</h2>
+                <p>Wind energy has evolved from a niche renewable technology into a cornerstone of the global energy transition. Once dominated by small, land-based turbines supplying local grids, wind power is now...</p>
+                <a href="article4.html">Read More</a>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <small>&copy; 2026 Typographix</small>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f" title="Facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter" title="Twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram" title="Instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in" title="LinkedIn"></i></a>
+        </div>
+    </footer> 
+
+    <!-- Script -->
+    <script src="https://kit.fontawesome.com/5b2c0ea3e1.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>

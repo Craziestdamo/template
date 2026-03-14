@@ -1,0 +1,22 @@
+{
+  "name": "typographix_blog-v3",
+  "version": "1.0.0",
+  "description": "Typographix Blog using SCSS",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Craziestdamo/template.git"
+  },
+  "author": "Damian Batey",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Craziestdamo/template/issues"
+  },
+  "homepage": "https://github.com/Craziestdamo/template#readme",
+  "devDependencies": {
+    "sass": "^1.98.0"
+  }
+}
